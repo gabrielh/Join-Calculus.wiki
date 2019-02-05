@@ -20,12 +20,12 @@ There are no tests included. Do keep in mind there the library has been tested o
 The goal of this library implementation of join-calculus is to give all C# users a chance to try out join-calculus and investigate its potential in the real world. The implementation is not optimized and it should be fairly easy to do some simple optimizations. However, since the implementation makes use of a main lock, it's performance is inherently limited.
 
 **Examples**
-The following snippet defines a simple asynchronous buffer :
-{{
+The following snippet defines a simple asynchronous buffer:
+
     (get & put).Do((T t) => {
         return t;
     });
-}}
+
 where the put method is asynchronous, while the get is synchronous and blocks until some value has been put in the buffer.
 
 The code contains the classic examples of join-calculus with 
