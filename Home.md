@@ -1,5 +1,3 @@
-**Introduction to join-calculus**
-
 [Introduction to Join-Calculus with some basic examples](http://softwaretransactions.com/2011/04/17/join-calculus/)
 
 [Reader-writer lock and the fair version](http://softwaretransactions.com/2011/04/24/join-calculus-examples/)
