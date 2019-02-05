@@ -1,6 +1,6 @@
 One of the simplest example of join-calculus it uses two synchronous channels to synchronize the putter and getter threads. When both get and put methods have been invoked, the value passed in the put is returned by the get method. Both get and put method will block until both methods have been invoked: get blocks until a put has been invoked, put blocks until a get has been invoked.
 
-Here is the code for a synchrounous buffer:
+Here is the code for a synchronous buffer:
 
 
     public class SyncBuffer<T>  {
